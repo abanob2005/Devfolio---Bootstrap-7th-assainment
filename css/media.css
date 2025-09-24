@@ -1,0 +1,21 @@
+/* ^ desktop first approach: from large to small */
+/* ^ bootstrap breakpoints: 1200px => 992px => 768px => 576px */
+
+
+@media screen and (min-width: 576px) {
+}
+
+
+@media screen and (min-width: 768px) {
+}
+
+@media screen and (min-width: 992px) {
+}
+@media screen and (min-width: 1200px) {
+
+}
+
+
+
+
+
